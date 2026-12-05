@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Roboto+Condensed&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *)) {
+  
+}
+
+*, 
+*::after, 
+*::before {
+
+  /* box-sizing: border-box; */
+}
+
+
+html, body {
+  font-weight: 500;
+  font-family: 'Manrope', sans-serif;
+  scroll-behavior: smooth;
+  cursor: none;
+}
+@theme{
+  --color-primary: #5044e5;
+}
